@@ -1,0 +1,118 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    height: 100vh;
+    font-family: 'Segoe UI', sans-serif;
+    background: radial-gradient(circle at top, #0f3d1e, #000);
+    color: white;
+}
+
+.container {
+    display: flex;
+    height: 100%;
+}
+
+.control-panel {
+    width: 30%;
+    background: rgba(0,0,0,0.7);
+    padding: 40px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 15px;
+}
+
+.control-panel h1 {
+    color: #00ff88;
+    letter-spacing: 2px;
+}
+
+.control-panel input {
+    padding: 12px;
+    font-size: 18px;
+    border-radius: 6px;
+    border: none;
+}
+
+.control-panel button {
+    padding: 14px;
+    font-size: 18px;
+    background: #00ff88;
+    border: none;
+    border-radius: 6px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.profile {
+    width: 70%;
+    display: none;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    position: relative;
+}
+
+.badge {
+    position: absolute;
+    top: 50px;
+    background: #00ff88;
+    color: rgb(0, 0, 0);
+    padding: 10px 40px;
+    font-weight: bold;
+    letter-spacing: 6px;
+}
+
+.profile img {
+    width: 360px;
+    height: 360px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 6px solid #00ff88;
+    box-shadow: 0 0 40px rgba(0,255,136,0.6);
+    cursor: pointer;
+}
+
+.number {
+    margin-top: 20px;
+    font-size: 42px;
+    font-weight: bold;
+    letter-spacing: 4px;
+}
+
+img:fullscreen {
+    background: black;
+    object-fit: contain;
+}
+/* Normal view - round */
+.profile img {
+    width: 380px;
+    height: 380px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 6px solid #00ff88;
+    box-shadow: 0 0 40px rgba(0,255,136,0.6);
+    cursor: pointer;
+}
+
+/* FULLSCREEN view - square */
+img:fullscreen {
+    width: 100vw;
+    height: 100vh;
+    border-radius: 0;
+    border: none;
+    box-shadow: none;
+    background: black;
+    object-fit: contain;
+}
+.match-logo {
+    width: 100%;
+    max-width: 250px;
+    margin: 0 auto 25px;
+    display: block;
+    border-radius: 12px;
+    box-shadow: 0 0 25px rgba(0,255,136,0.4);
+}

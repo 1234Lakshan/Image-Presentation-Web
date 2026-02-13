@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Cricket Player Display</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <div class="control-panel">
+
+    <img src="match.jpg" class="match-logo" alt="Match Logo">
+
+    <h1>PLAYER CALL</h1>
+    <input type="number" id="playerNumber" placeholder="Player No (1–63)">
+    <button onclick="showProfile()">DISPLAY</button>
+
+</div>
+
+
+    <div class="profile" id="profileBox">
+        <div class="badge">PLAYER</div>
+        <img id="profileImg" src="" alt="" onclick="openFullScreen()">
+        <div class="number" id="playerText"></div>
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
